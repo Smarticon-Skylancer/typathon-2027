@@ -1,0 +1,16 @@
+{
+  "name": "nacos-fubk-typathon",
+  "version": "1.0.0",
+  "description": "Typing race game with a daily streak, plus a local-wifi Typathon mode with an organizer dashboard. Built for NACOS FUBK.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["typing", "typing-game", "typathon", "websocket", "education", "nacos"],
+  "license": "MIT",
+  "private": false,
+  "dependencies": {},
+  "devDependencies": {}
+}

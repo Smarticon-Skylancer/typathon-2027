@@ -1,0 +1,8 @@
+// Level texts and text generator
+// Classic script: shares globals with the other files in js/. Load order is set in index.html.
+const pools=["asdf jkl; sad lad ask dad fall flask salad all lass add gas had has half glass hall dash".split(" "),
+"the road car fast race drive win time hand keep light turn city school water market friend work good money learn phone book night".split(" "),
+["The driver kept both hands on the wheel.","Practice a little every day and your speed will grow.","The market in town opens early in the morning.","Slow down on the bend, then speed up on the straight road.","A good student reads the question before writing.","Rain fell all night, so the road was still wet."],
+["NACOS FUBK welcomes every new computing student to Birnin Kebbi.","A good programmer reads the error message before asking for help.","Federal University Birnin Kebbi trains the next generation of Nigerian developers.","An algorithm is a clear list of steps that solves a problem.","Every great software engineer began by writing a simple hello world.","Data tells a story when you take time to clean it first.","Back up your files today because tomorrow your laptop may not start.","Computing science students build the tools that move the country forward.","Strong passwords and careful clicks keep your accounts safe."],
+"code array loop python server network binary function database compiler variable router kernel cloud pixel syntax debug browser cache script".split(" ")];
+const mk=l=>l==2||l==3?[...pools[l]].sort(()=>Math.random()-.5).slice(0,3).join(' '):Array.from({length:28},()=>pools[l][Math.random()*pools[l].length|0]).join(' ');

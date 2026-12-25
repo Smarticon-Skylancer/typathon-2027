@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NACOS FUBK Typathon</title>
+<link rel="stylesheet" href="css/style.css"></head><body><main>
+<div id="gate"><div><h2 style="margin:0">Enter your name</h2><span>It appears on your car and in every race.</span>
+<input id="nm" maxlength="16" placeholder="Your name"><button id="go">Start driving</button></div></div>
+<header><h1>🏁 NACOS FUBK Typathon</h1><div>Driver: <b id="who"></b> <button class="alt" id="chg">Change</button> <span class="chip" id="stk">🔥 0</span></div></header>
+<nav id="nav"><button data-t="solo">Practice</button><button data-t="daily">Daily goal</button><button data-t="typa">Typathon</button><button data-t="org">Organizer</button></nav>
+
+<section class="panel" id="p-solo"><select id="level"><option value="0">Level 1: home row</option><option value="1">Level 2: common words</option><option value="2">Level 3: sentences</option><option value="3">NACOS sentences</option><option value="4">Tech words</option></select>
+<select id="diff"><option value="12">Easy rivals</option><option value="25" selected>Medium rivals</option><option value="45">Hard rivals</option></select>
+<button id="start">Start race</button><span>Best: <b id="best">0</b> WPM</span></section>
+
+<section class="panel" id="p-daily" hidden><div id="dinfo" style="width:100%"></div><button id="dstart">Start lesson</button></section>
+
+<section class="panel" id="p-typa" hidden><span id="net" style="width:100%">Not connected.</span>
+<button id="join">Join the Typathon</button><span id="lobby"></span></section>
+
+<section class="panel" id="p-org" hidden>
+<span id="onet" style="width:100%">Not connected.</span>
+<div id="pinbox"><input id="pin" placeholder="Organizer PIN" inputmode="numeric" size="12"> <button id="opin">Open dashboard</button></div>
+<div id="dash" hidden style="width:100%"><div class="panel" style="padding:0;background:none"><select id="olevel"><option value="0">Level 1: home row</option><option value="1" selected>Level 2: common words</option><option value="2">Level 3: sentences</option><option value="3">NACOS sentences</option><option value="4">Tech words</option></select>
+<select id="orounds"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select> rounds
+<button id="ostart">Start next round</button><button class="alt" id="oend">End round</button><button class="alt" id="oreset">Back to lobby</button>
+<input id="ocut" type="number" min="1" value="10" style="width:70px"><button class="alt" id="ocutb">Keep top N</button>
+<button class="alt" id="opod">Podium</button><button class="alt" id="ocsv">Export CSV</button><button class="alt" id="oclear">New event</button><b id="ostat"></b></div>
+<canvas id="ocv"></canvas><small>Click a player card to mirror their screen live.</small><div id="cards"></div></div></section>
+
+<div id="podium" hidden><div class="mbox" style="text-align:center"><h2 style="margin:0">🏆 NACOS FUBK Typathon</h2><small>Nigerian Association of Computing Science Students · Federal University Birnin Kebbi</small>
+<div id="pdm"></div><div id="ptab"></div><p><button class="alt" id="pfs">Full screen</button> <button id="px">Close</button></p></div></div>
+<div id="mirror" hidden><div class="mbox"><div class="mtop"><span><button class="alt" id="mprev">&#9664;</button> <b id="mname"></b> <button class="alt" id="mnext">&#9654;</button></span><span id="mstat"></span><span><button class="alt" id="mfs">Full screen</button> <button id="mx">Close</button></span></div>
+<canvas id="mcv"></canvas><div id="mtext"></div><div id="mkb"></div></div></div>
+<div id="race">
+<canvas id="cv"></canvas>
+<div id="stats"><span>Speed: <b id="wpm">0</b> WPM</span><span>Accuracy: <b id="acc">100</b>%</span></div>
+<div id="msg">Choose a mode and press start.</div>
+<div id="text"></div>
+<input id="in" placeholder="Type here" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" disabled>
+<div id="kb"></div></div>
+</main>
+<script src="js/core.js"></script>
+<script src="js/data.js"></script>
+<script src="js/profile.js"></script>
+<script src="js/keyboard.js"></script>
+<script src="js/track.js"></script>
+<script src="js/race.js"></script>
+<script src="js/tabs.js"></script>
+<script src="js/daily.js"></script>
+<script src="js/net.js"></script>
+<script src="js/organizer.js"></script>
+<script src="js/app.js"></script></body></html>
